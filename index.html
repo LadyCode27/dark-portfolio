@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lady Coder (Fato) — Portfolio</title>
+  <meta name="description" content="Professional dark portfolio of Lady Coder" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <h1 class="logo">Lady Coder <span class="nick"></span></h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2 class="title">Hi, I’m <span>Lady Coder</span></h2>
+          <p class="subtitle">A passionate web developer crafting elegant and responsive designs.</p>
+          <p class="ctas">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact</a>
+          </p>
+        </div>
+        <div class="hero-avatar">
+          <img src="assets/avatar.png" alt="Lady Coder avatar" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3 class="section-title">About Me</h3>
+      <p>
+        I’m a developer focused on building functional, visually appealing web projects.  
+        I believe in the beauty of clean design and the power of solid code.
+      </p>
+      <ul class="skills">
+        <li>HTML5 & CSS3</li>
+        <li>Responsive Design</li>
+        <li>Flask / Python</li>
+        <li>React Basics</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h3 class="section-title">Projects</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Portfolio Website</h4>
+          <p>A dark and professional personal portfolio.</p>
+          <p class="tag">HTML • CSS</p>
+          <a class="card-link" href="#">View</a>
+        </article>
+
+        <article class="card">
+          <h4>BrainBlast Quiz</h4>
+          <p>Quiz web app built with Flask and Python backend.</p>
+          <p class="tag">Python • Flask</p>
+          <a class="card-link" href="#">View</a>
+        </article>
+
+        <article class="card">
+          <h4>Contact Book</h4>
+          <p>Manage contacts in a clean dark-themed UI.</p>
+          <p class="tag">Flask • HTML</p>
+          <a class="card-link" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3 class="section-title">Contact</h3>
+      <p>Let’s collaborate or chat about web development:</p>
+      <form action="mailto:your-email@example.com" method="post" enctype="text/plain" class="contact-form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Your message..." required></textarea>
+        </label>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Lady Coder . Designed with precision and passion.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
